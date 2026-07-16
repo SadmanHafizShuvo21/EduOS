@@ -121,7 +121,7 @@ void Shell::executeCommand(const std::string& command) {
         system("cls");
     }
     else if (cmd == "exit" || cmd == "logout") {
-        std::cout << "\nLogout successful. Goodbye!\n\n";
+        std::cout << "\nShutdown successful. Goodbye!\n\n";
         StorageManager::getInstance().saveAll();
         isRunning = false;
     }
